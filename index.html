@@ -86,8 +86,8 @@
     <section>
       <p class="prompt">$ things_i_built_for_fun</p>
       <p class="entry-head">chess transformer on lichess</p>
-      <p class="indent">decoder-only transformer that plays from the move sequence alone: no board state, no search. 205m params trained on 3.1b tokens (37m filtered games via a duckdb pipeline), plus a 512m scaling run on 8xgaudi2. ran as a lichess bot on onnx int8 on ec2 (~50 ms/move): 6,000+ games, 2500+ rapid.</p>
-      <p class="indent">&rarr; <a href="https://github.com/sonuishaq67/chess" target="_blank" rel="noopener">github.com/sonuishaq67/chess</a> &middot; <a href="https://lichess.org/@/Q_K_V" target="_blank" rel="noopener">lichess.org/@/Q_K_V</a></p>
+      <p class="indent">500m-param decoder-only transformer trained on 10b tokens across 8xgaudi2, fed by a duckdb pipeline over 100m+ games. serves live games at sub-second latency via onnx on ec2. challenge it on lichess.</p>
+      <p class="indent">&rarr; <a href="https://github.com/sonuishaq67/chess" target="_blank" rel="noopener">github.com/sonuishaq67/chess</a></p>
 
       <p class="entry-head space-top">pong, but the agent learns it</p>
       <p class="indent">double-dqn reinforcement learner that hits 100% win rate on 10k games. 91% training speedup from 16 parallel async vector envs + torch.compile.</p>
